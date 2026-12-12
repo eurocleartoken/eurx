@@ -1,14 +1,5 @@
-body {
-    font-family: 'Segoe UI', system-ui, sans-serif;
-    color: var(--text);
-    overflow-x: hidden;
-    transition: color 0.4s;
-    background: linear-gradient(-45deg, #050814, #0a0e27, #1a1a3a, #2a1a0a, #050814);
-    background-size: 400% 400%;
-    animation: gradientBG 15s ease infinite;
-    /* ДОБАВЛЕННЫЕ СТРОКИ ДЛЯ МОБИЛЬНЫХ */
-    will-change: background-position;
-    transform: translateZ(0);
-    -webkit-backface-visibility: hidden;
-    backface-visibility: hidden;
-}
+<div style="max-width: 900px; margin: 0 auto 50px; padding: 0 20px; text-align: center;">
+    <h2 style="color: var(--neon-gold); margin-bottom: 20px;">📺 Live: Bloomberg Business News (USA)</h2>
+    <p style="color: var(--muted); margin-bottom: 20px;">Bloomberg не разрешает встраивание на сторонние сайты. Нажми кнопку ниже, чтобы смотреть прямой эфир на YouTube.</p>
+    <a href="https://www.youtube.com/@markets/live" target="_blank" class="btn-gold" style="font-size: 18px; padding: 15px 30px;">Смотреть Bloomberg Live на YouTube →</a>
+</div>

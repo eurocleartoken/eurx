@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SWIFT/SEPA — Ecosystem 123</title><link rel="stylesheet" href="style.css">
+<style>
+.form-block { background: var(--card-bg); border: 1px solid var(--neon); border-radius: 16px; padding: 24px; margin-bottom: 30px; }
+.form-group { margin-bottom: 12px; } .form-group label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+.form-group input { width: 100%; padding: 10px; background: rgba(0,0,0,0.2); border: 1px solid var(--border); border-radius: 8px; color: var(--text); }
+.code-box { background: rgba(0,0,0,0.4); border: 1px solid var(--border); border-radius: 8px; padding: 16px; font-family: 'Courier New', monospace; font-size: 12px; color: var(--text); white-space: pre-wrap; }
+.code-box .tag { color: var(--neon); } .code-box .value { color: var(--neon-gold); }
+.dynamic { color: #2ecc40; font-weight: bold; }
+</style>
+</head>
+<body>
+    <div class="marquee-top"><div class="marquee-content"><span>SWIFT MT</span><span>ISO 20022 MX</span><span>SEPA</span><span>MT103</span><span>MT202</span></div></div>
+    <header><div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div><nav><a href="index.html">Home</a><a href="swaps.html">Swaps</a><a href="rwa.html">RWA</a><a href="marketplace.html">Marketplace</a><a href="stocks.html">Stocks</a><a href="eco-exit.html">Eco Exit</a><a href="fintech.html">Fintech</a><a href="swift-sepa.html" class="active">SWIFT/SEPA</a><a href="ten.html">€TEN</a><a href="eurx.html">EURX</a></nav><button id="theme-toggle" class="theme-btn">🌙</button></header>
+    <main class="hero" style="padding: 40px 20px; max-width: 1000px; margin: 0 auto;">
+        <h1>🏦 SWIFT / SEPA Examples</h1>
+        <p class="subtitle">Enter sender details to update examples.</p>
+        
+        <div class="form-block">
+            <h2>📝 Sender Details</h2>
+            <div class="form-group"><label>Name:</label><input type="text" id="sender-name" value="JOHN DOE"></div>
+            <div class="form-group"><label>Account:</label><input type="text" id="sender-account" value="123456789"></div>
+            <div class="form-group"><label>BIC:</label><input type="text" id="sender-bic" value="CHASUS33XXX"></div>
+            <div class="form-group"><label>Address:</label><input type="text" id="sender-address" value="123 MAIN STREET, NEW YORK, US"></div>
+        </div>
+
+        <div class="card" style="text-align: left;">
+            <h2>1. MT103 (Customer Transfer for €TEN or EURX)</h2>
+            <div class="code-box">
+<span class="tag">:20:</span><span class="value">REF-2026-001</span>
+<span class="tag">:32A:</span><span class="value">261212USD10000,00</span>
+<span class="tag">:50K:</span><span class="value">/<span class="dynamic" id="mt103-account">123456789</span></span>
+<span class="value"><span class="dynamic" id="mt103-name">JOHN DOE</span></span>
+<span class="value"><span class="dynamic" id="mt103-address">123 MAIN STREET, NEW YORK, US</span></span>
+<span class="tag">:57A:</span><span class="value">CHASUS33XXX</span>
+<span class="tag">:59:</span><span class="value">/987654321</span>
+<span class="value">ECOSYSTEM 123 TREASURY</span>
+<span class="tag">:70:</span><span class="value">PURCHASE OF €TEN (€10) OR EURX TOKENS</span>
+            </div>
+        </div>
+
+        <div class="card" style="text-align: left; margin-top: 20px;">
+            <h2>2. pacs.008 (SEPA for EURX)</h2>
+            <div class="code-box">
+&lt;<span class="tag">Document</span>&gt;
+  &lt;<span class="tag">FIToFICstmrCdtTrf</span>&gt;
+    &lt;<span class="tag">CdtTrfTxInf</span>&gt;
+      &lt;<span class="tag">Dbtr</span>&gt;&lt;<span class="tag">Nm</span>&gt;<span class="dynamic" id="pacs-dbtr-name">JOHN DOE</span>&lt;/<span class="tag">Nm</span>&gt;&lt;/<span class="tag">Dbtr</span>&gt;
+      &lt;<span class="tag">Cdtr</span>&gt;&lt;<span class="tag">Nm</span>&gt;<span class="value">ECOSYSTEM 123 TREASURY</span>&lt;/<span class="tag">Nm</span>&gt;&lt;/<span class="tag">Cdtr</span>&gt;
+      &lt;<span class="tag">RmtInf</span>&gt;&lt;<span class="tag">Ustrd</span>&gt;<span class="value">PURCHASE OF EURX TOKENS</span>&lt;/<span class="tag">Ustrd</span>&gt;&lt;/<span class="tag">RmtInf</span>&gt;
+    &lt;/<span class="tag">CdtTrfTxInf</span>&gt;
+  &lt;/<span class="tag">FIToFICstmrCdtTrf</span>&gt;
+&lt;/<span class="tag">Document</span>&gt;
+            </div>
+        </div>
+
+        <div class="card" style="text-align: left; margin-top: 20px;">
+            <h2>3. MT202 COV (Bank to Bank)</h2>
+            <div class="code-box">
+<span class="tag">:20:</span><span class="value">BANKREF-2026-001</span>
+<span class="tag">:52A:</span><span class="value"><span class="dynamic" id="mt202-bic">CHASUS33XXX</span></span>
+<span class="tag">:72:</span><span class="value">/INS/PURCHASE OF EURX TOKENS</span>
+            </div>
+        </div>
+
+        <a href="index.html" style="display: inline-block; margin: 40px 0; color: var(--neon-gold); text-decoration: none;">← Back to Home</a>
+    </main>
+    <footer><p>© 2026 Ecosystem 123.</p></footer>
+    <script>
+        // Theme
+        const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; }
+        toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });
+
+        // Interactivity
+        const inputs = { name: document.getElementById('sender-name'), account: document.getElementById('sender-account'), bic: document.getElementById('sender-bic'), address: document.getElementById('sender-address') };
+        function updateExamples() {
+            document.getElementById('mt103-account').textContent = inputs.account.value || '123456789';
+            document.getElementById('mt103-name').textContent = inputs.name.value || 'JOHN DOE';
+            document.getElementById('mt103-address').textContent = inputs.address.value || '123 MAIN STREET, NEW YORK, US';
+            document.getElementById('pacs-dbtr-name').textContent = inputs.name.value || 'JOHN DOE';
+            document.getElementById('mt202-bic').textContent = inputs.bic.value || 'CHASUS33XXX';
+        }
+        Object.values(inputs).forEach(input => input.addEventListener('input', updateExamples));
+        updateExamples();
+    </script>
+</body>
+</html>

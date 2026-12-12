@@ -1,33 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Markets — Ecosystem 123</title><link rel="stylesheet" href="style.css"></head>
-<body>
-    <div class="marquee-top"><div class="marquee-content"><span>COMMODITIES</span><span>PRECIOUS METALS</span><span>AVIATION</span><span>LEASING</span></div></div>
-    <header>
-        <div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div>
-        <nav><a href="index.html">Home</a><a href="swaps.html">Swaps</a><a href="rwa.html">RWA</a><a href="marketplace.html">Marketplace</a><a href="stocks.html" class="active">Stocks</a><a href="eco-exit.html">Eco Exit</a><a href="fintech.html">Fintech</a><a href="swift-sepa.html">SWIFT/SEPA</a><a href="ten.html">€TEN</a><a href="eurx.html">EURX</a></nav>
-        <button id="theme-toggle" class="theme-btn">🌙</button>
-    </header>
-    <main class="hero"><h1>📈 <span class="gold-text">Global Markets</span></h1><p class="subtitle">Trade everything from oil to private jets.</p></main>
-    <section class="grid-section">
-        <div class="card"><h2>🛢️ Commodities</h2><p>Oil, gas, agriculture.</p><a href="https://www.cmegroup.com/" target="_blank" class="btn-gold">CME →</a></div>
-        <div class="card"><h2>🥇 Precious Metals</h2><p>Gold, silver, platinum.</p><a href="https://www.lbma.org.uk/" target="_blank" class="btn-gold">LBMA →</a></div>
-        <div class="card"><h2>💎 Diamonds</h2><p>Certified gems.</p><a href="https://www.bluenile.com/" target="_blank" class="btn-gold">Blue Nile →</a></div>
-        <div class="card"><h2>✈️ Aviation</h2><p>Jets, leasing.</p><a href="https://www.boeing.com/" target="_blank" class="btn-gold">Boeing →</a><a href="https://www.airbus.com/" target="_blank" class="btn-neon" style="margin-top:8px;">Airbus →</a></div>
-        <div class="card"><h2>💳 Leasing</h2><p>Corporate credit.</p><a href="https://www.hsbc.com/" target="_blank" class="btn-gold">HSBC →</a></div>
-        <div class="card"><h2>🏛️ Exchanges</h2><p>NYSE, NASDAQ.</p><a href="https://www.nyse.com/" target="_blank" class="btn-gold">NYSE →</a></div>
-    </section>
-    <div style="max-width: 900px; margin: 0 auto 50px; padding: 0 20px;">
-        <h2 style="color: var(--neon-gold); text-align: center; margin-bottom: 20px;">📺 Live: Euronews (Europe)</h2>
-        <div style="border: 1px solid var(--neon-gold); border-radius: 16px; overflow: hidden; box-shadow: 0 0 30px var(--gold-glow);">
-            <iframe width="100%" height="500" src="https://www.youtube.com/embed/sPgqEHsONK8?autoplay=0&mute=1" title="Euronews Live" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        </div>
-    </div>
-    <footer><p>© 2026 Ecosystem 123.</p></footer>
-    <script>
-        const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme');
-        if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; }
-        toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });
-    </script>
-</body>
-</html>
+<div style="max-width: 900px; margin: 0 auto 50px; padding: 0 20px; text-align: center;">
+    <h2 style="color: var(--neon-gold); margin-bottom: 20px;">📺 Live: Euronews (Europe)</h2>
+    <p style="color: var(--muted); margin-bottom: 20px;">Euronews не разрешает встраивание. Нажми кнопку ниже, чтобы смотреть прямой эфир на YouTube.</p>
+    <a href="https://www.youtube.com/@euronews/live" target="_blank" class="btn-gold" style="font-size: 18px; padding: 15px 30px;">Смотреть Euronews Live на YouTube →</a>
+</div>

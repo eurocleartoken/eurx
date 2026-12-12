@@ -6,122 +6,98 @@
     <title>EURX — Institutional Banking Token | Ecosystem 123</title>
     <link rel="stylesheet" href="style.css">
     <style>
-        /* Дополнительные стили для этой страницы */
-        .dashboard-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 16px;
-            margin: 30px 0;
-        }
-        .dash-card {
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 16px;
-            padding: 20px;
-            text-align: center;
-            transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
-        }
-        .dash-card:hover {
-            transform: translateY(-5px);
-            border-color: var(--neon);
-            box-shadow: 0 0 20px var(--shadow);
-        }
-        .dash-label {
-            font-size: 12px;
-            color: var(--muted);
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 8px;
-        }
-        .dash-value {
-            font-size: 24px;
-            font-weight: 700;
-            color: var(--neon);
-            text-shadow: 0 0 10px var(--neon);
-        }
+        /* ... (стили из предыдущего ответа остаются без изменений) ... */
+        .dashboard-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 30px 0; }
+        .dash-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 20px; text-align: center; transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s; }
+        .dash-card:hover { transform: translateY(-5px); border-color: var(--neon); box-shadow: 0 0 20px var(--shadow); }
+        .dash-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+        .dash-value { font-size: 24px; font-weight: 700; color: var(--neon); text-shadow: 0 0 10px var(--neon); }
         .dash-value.gold { color: var(--neon-gold); text-shadow: 0 0 10px var(--neon-gold); }
         .dash-value.green { color: var(--green); text-shadow: 0 0 10px var(--green); }
-        
-        .link-group {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            justify-content: center;
-            margin: 20px 0;
+        .link-group { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 20px 0; }
+        .link-btn { display: inline-block; padding: 10px 18px; background: transparent; border: 1px solid var(--border); color: var(--text); text-decoration: none; border-radius: 8px; font-size: 13px; transition: all 0.3s; }
+        .link-btn:hover { border-color: var(--neon); color: var(--neon); box-shadow: 0 0 10px var(--shadow); }
+        .link-btn.primary { border-color: var(--neon); color: var(--neon); }
+        .link-btn.primary:hover { background: var(--neon); color: var(--bg); }
+        .link-btn.gold { border-color: var(--neon-gold); color: var(--neon-gold); }
+        .link-btn.gold:hover { background: var(--neon-gold); color: var(--bg); }
+        .data-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        .data-table th, .data-table td { text-align: left; padding: 12px; border-bottom: 1px solid var(--border); font-size: 14px; }
+        .data-table th { color: var(--neon); font-weight: 600; }
+        .data-table tr:hover td { background: rgba(255,255,255,0.02); }
+        .badge { display: inline-block; padding: 4px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; text-transform: uppercase; }
+        .badge-green { background: rgba(46, 204, 64, 0.15); color: var(--green); border: 1px solid var(--green); }
+        .section-title { text-align: center; margin: 60px 0 30px; font-size: 28px; color: var(--neon-gold); }
+
+        /* Новые стили для графика и виджета */
+        .chart-container {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 20px;
+            margin: 0 auto 40px;
+            max-width: 1100px;
         }
-        .link-btn {
-            display: inline-block;
-            padding: 10px 18px;
+        .chart-tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .chart-tab {
+            padding: 8px 20px;
             background: transparent;
             border: 1px solid var(--border);
-            color: var(--text);
-            text-decoration: none;
-            border-radius: 8px;
-            font-size: 13px;
+            border-radius: 20px;
+            color: var(--muted);
+            cursor: pointer;
+            font-size: 14px;
             transition: all 0.3s;
         }
-        .link-btn:hover {
+        .chart-tab.active {
             border-color: var(--neon);
             color: var(--neon);
-            box-shadow: 0 0 10px var(--shadow);
+            background: rgba(0, 240, 255, 0.05);
         }
-        .link-btn.primary {
-            border-color: var(--neon);
-            color: var(--neon);
-        }
-        .link-btn.primary:hover {
-            background: var(--neon);
-            color: var(--bg);
-        }
-        .link-btn.gold {
-            border-color: var(--neon-gold);
-            color: var(--neon-gold);
-        }
-        .link-btn.gold:hover {
-            background: var(--neon-gold);
-            color: var(--bg);
-        }
-
-        /* Таблицы */
-        .data-table {
+        .chart-iframe {
             width: 100%;
-            border-collapse: collapse;
-            margin: 20px 0;
+            height: 500px;
+            border: none;
+            border-radius: 12px;
+            background: #0a0e27;
         }
-        .data-table th, .data-table td {
-            text-align: left;
-            padding: 12px;
-            border-bottom: 1px solid var(--border);
+        .buy-widget {
+            background: var(--card-bg);
+            border: 1px solid var(--neon);
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 500px;
+            margin: 0 auto 40px;
+            text-align: center;
+            box-shadow: 0 0 30px var(--shadow);
+        }
+        .buy-widget h2 {
+            color: var(--neon-gold);
+            margin-bottom: 15px;
+        }
+        .buy-widget p {
+            color: var(--muted);
+            margin-bottom: 20px;
             font-size: 14px;
         }
-        .data-table th {
-            color: var(--neon);
-            font-weight: 600;
-        }
-        .data-table tr:hover td {
-            background: rgba(255,255,255,0.02);
-        }
-
-        /* Бейджи */
-        .badge {
-            display: inline-block;
-            padding: 4px 10px;
-            border-radius: 20px;
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-        }
-        .badge-green { background: rgba(46, 204, 64, 0.15); color: var(--green); border: 1px solid var(--green); }
-        .badge-gold { background: rgba(255, 215, 0, 0.15); color: var(--neon-gold); border: 1px solid var(--neon-gold); }
-        .badge-red { background: rgba(255, 0, 229, 0.15); color: var(--neon-pink); border: 1px solid var(--neon-pink); }
-
-        /* Секции */
-        .section-title {
+        .buy-input {
+            width: 100%;
+            padding: 12px;
+            background: rgba(0,0,0,0.2);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: var(--text);
+            font-size: 16px;
             text-align: center;
-            margin: 60px 0 30px;
-            font-size: 28px;
-            color: var(--neon-gold);
+            margin-bottom: 15px;
         }
+        .buy-input:focus { outline: none; border-color: var(--neon); }
     </style>
 </head>
 <body>
@@ -207,6 +183,26 @@
             <a href="https://www.geckoterminal.com/eth/pools/0xf4e9be72eced0c09a7c345cf75d9f56d71ec3aab" target="_blank" class="link-btn gold">🥞 PancakeSwap V3 (EURX/USDC)</a>
             <a href="https://opensea.io/token/ethereum/0xee1fcca8a4b8621efb8bea3341cabaa085f5889c" target="_blank" class="link-btn primary">🌊 OpenSea</a>
             <a href="https://etherscan.io/token/0xee1fcca8a4b8621efb8bea3341cabaa085f5889c" target="_blank" class="link-btn">🔍 Etherscan</a>
+        </div>
+
+        <!-- NEW: Live Price Chart -->
+        <h2 class="section-title">📈 Live Price Chart</h2>
+        <div class="chart-container">
+            <div class="chart-tabs">
+                <button class="chart-tab active" onclick="switchChart('curve')">Curve Pool (EURX/€10)</button>
+                <button class="chart-tab" onclick="switchChart('pancake')">PancakeSwap V3 (EURX/USDC)</button>
+            </div>
+            <iframe id="price-chart" class="chart-iframe" src="https://www.geckoterminal.com/eth/pools/0x4d2b5d88af79f09c95112b2bcbfecaafebf6cb70?embed=1&info=0&swaps=0&light_chart=0" allowfullscreen></iframe>
+        </div>
+
+        <!-- NEW: Instant Buy Widget -->
+        <h2 class="section-title">⚡ Instant Buy (via Uniswap)</h2>
+        <div class="buy-widget">
+            <h2>Buy EURX Now</h2>
+            <p>Enter the amount of USD you want to spend. You will be redirected to Uniswap to complete the swap securely.</p>
+            <input type="number" id="buy-amount" class="buy-input" placeholder="Enter USD amount (e.g., 100)" min="1" step="1">
+            <button onclick="buyEURRX()" class="link-btn primary" style="width: 100%; padding: 15px; font-size: 16px;">🦄 Buy EURX with USDC →</button>
+            <p style="margin-top: 15px; font-size: 12px; color: var(--muted);">Powered by Uniswap. Non-custodial. You keep control of your wallet.</p>
         </div>
 
         <!-- Trading Pools Section -->
@@ -320,6 +316,7 @@
     </footer>
 
     <script>
+        // Theme Toggle
         const toggleBtn = document.getElementById('theme-toggle');
         const savedTheme = localStorage.getItem('theme');
         if (savedTheme === 'light') {
@@ -332,6 +329,33 @@
             toggleBtn.textContent = isLight ? '☀️' : '🌙';
             localStorage.setItem('theme', isLight ? 'light' : 'dark');
         });
+
+        // Chart Switcher
+        function switchChart(pool) {
+            const iframe = document.getElementById('price-chart');
+            const tabs = document.querySelectorAll('.chart-tab');
+            tabs.forEach(t => t.classList.remove('active'));
+
+            if (pool === 'curve') {
+                iframe.src = "https://www.geckoterminal.com/eth/pools/0x4d2b5d88af79f09c95112b2bcbfecaafebf6cb70?embed=1&info=0&swaps=0&light_chart=0";
+                tabs[0].classList.add('active');
+            } else if (pool === 'pancake') {
+                iframe.src = "https://www.geckoterminal.com/eth/pools/0xf4e9be72eced0c09a7c345cf75d9f56d71ec3aab?embed=1&info=0&swaps=0&light_chart=0";
+                tabs[1].classList.add('active');
+            }
+        }
+
+        // Instant Buy Function
+        function buyEURRX() {
+            const amount = document.getElementById('buy-amount').value;
+            if (!amount || amount <= 0) {
+                alert('Please enter a valid USD amount (e.g., 100).');
+                return;
+            }
+            // Uniswap redirect with pre-filled amount (approximate logic)
+            // In a real app, you'd use Uniswap SDK to calculate exact output. Here, we redirect to the swap page.
+            window.open('https://app.uniswap.org/#/swap?outputCurrency=0xee1fcca8a4b8621efb8bea3341cabaa085f5889c&exactAmount=' + amount + '&exactField=input', '_blank');
+        }
     </script>
 </body>
 </html>

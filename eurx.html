@@ -24,7 +24,7 @@
         <button id="theme-toggle" class="theme-btn">🌙</button>
     </header>
     <main class="hero" style="padding: 40px 20px;">
-        <!-- ИСПРАВЛЕНО: путь к картинке без папки assets -->
+        <!-- ИСПРАВЛЕН ПУТЬ -->
         <img src="eurx-logo.png" alt="EURX" onerror="this.style.display='none'" style="max-width: 160px; border-radius: 50%; border: 2px solid var(--neon-gold); box-shadow: 0 0 50px var(--gold-glow); margin-bottom: 20px;">
         <h1>EURX <span class="gold-text">Institutional</span></h1>
         <p class="subtitle">The Banking Bridge of Ecosystem 123</p>
@@ -45,53 +45,26 @@
             <iframe class="chart-iframe" src="https://www.geckoterminal.com/eth/pools/0x4d2b5d88af79f09c95112b2bcbfecaafebf6cb70?embed=1&info=0&swaps=0&light_chart=0" allowfullscreen></iframe>
         </div>
 
-        <!-- Whitepaper Section -->
         <div class="whitepaper">
             <h2>📄 EURX Whitepaper (Summary)</h2>
-            
             <h3>1. Executive Summary</h3>
-            <p>EURX is the institutional-grade ERC-20 token powering the banking and settlement layer of Ecosystem 123. It is designed for high-value corporate transactions, cross-border SWIFT/SEPA payments, and Real World Asset (RWA) infrastructure funding. Unlike speculative tokens, EURX focuses on utility, compliance, and deep liquidity through partnerships with Curve Finance and PancakeSwap V3.</p>
-
+            <p>EURX is the institutional-grade ERC-20 token powering the banking and settlement layer of Ecosystem 123. It is designed for high-value corporate transactions, cross-border SWIFT/SEPA payments, and Real World Asset (RWA) infrastructure funding.</p>
             <h3>2. Problem Statement</h3>
-            <p>Traditional cross-border settlements via SWIFT are slow (2-5 days) and expensive. Stablecoins exist, but most lack institutional-grade infrastructure for large-scale B2B payments, RWA integration, and compliance with banking standards (MT/MX messages). EURX bridges this gap by combining blockchain efficiency with TradFi messaging standards.</p>
-
+            <p>Traditional cross-border settlements via SWIFT are slow (2-5 days) and expensive. EURX bridges this gap by combining blockchain efficiency with TradFi messaging standards.</p>
             <h3>3. Solution & Architecture</h3>
-            <p>EURX operates on Ethereum (ERC-20) with the following technical architecture:</p>
             <ul>
-                <li><strong>Smart Contract:</strong> Verified and audited, with no proxy and no honeypot (GT Security Score: 63.49).</li>
-                <li><strong>Liquidity Pools:</strong> Primary liquidity on Curve (EURX/€10) and PancakeSwap V3 (EURX/USDC) for low-slippage trading.</li>
-                <li><strong>Banking Integration:</strong> Full support for SWIFT MT103, MT202 COV, and ISO 20022 pacs.008 messages, enabling direct fiat-to-EURX settlements.</li>
-                <li><strong>RWA Backing Concept:</strong> EURX is designed to be backed by tokenized real-world assets (energy, infrastructure, precious metals) within the Ecosystem 123 Vault.</li>
+                <li><strong>Smart Contract:</strong> Verified and audited.</li>
+                <li><strong>Liquidity Pools:</strong> Primary liquidity on Curve and PancakeSwap V3.</li>
+                <li><strong>Banking Integration:</strong> Full support for SWIFT MT103, MT202 COV, and ISO 20022 pacs.008.</li>
             </ul>
-
             <h3>4. Tokenomics</h3>
-            <p>Total Supply: 100,000,000 EURX. Distribution:</p>
-            <ul>
-                <li><strong>35% PinkSale Presale:</strong> Fundraising for liquidity and development.</li>
-                <li><strong>30% Liquidity (Uniswap/Curve):</strong> Locked for 24 months via PinkLock.</li>
-                <li><strong>20% Institutional Vault:</strong> Reserved for bank partnerships and RWA projects.</li>
-                <li><strong>10% Marketing & CEX:</strong> Listings, B2B events, and institutional outreach.</li>
-                <li><strong>5% Team & Dev:</strong> Vesting over 36 months (12-month cliff + 24-month linear).</li>
-            </ul>
-
+            <p>Total Supply: 100,000,000 EURX. 35% Presale, 30% Liquidity, 20% Institutional Vault, 10% Marketing, 5% Team.</p>
             <h3>5. Use Cases</h3>
             <ul>
-                <li><strong>Corporate Settlements:</strong> Pay suppliers and partners across borders using EURX, settled in minutes instead of days.</li>
-                <li><strong>RWA Funding:</strong> Invest in tokenized energy and infrastructure projects via the Ecosystem 123 RWA platform.</li>
-                <li><strong>Banking Rails:</strong> Convert fiat to EURX via SWIFT/SEPA using standard MT/MX messages.</li>
-                <li><strong>Collateral & Leasing:</strong> Use EURX as collateral for equipment leasing and lombard loans within the ecosystem.</li>
+                <li><strong>Corporate Settlements:</strong> Pay suppliers globally in minutes.</li>
+                <li><strong>RWA Funding:</strong> Invest in tokenized energy projects.</li>
+                <li><strong>Collateral & Leasing:</strong> Use EURX for equipment leasing.</li>
             </ul>
-
-            <h3>6. Roadmap</h3>
-            <ul>
-                <li><strong>Q1 2026:</strong> Token launch on Ethereum, Curve & PancakeSwap pools live.</li>
-                <li><strong>Q2 2026:</strong> PinkSale presale, SWIFT/SEPA integration documentation release.</li>
-                <li><strong>Q3 2026:</strong> Institutional Vault multisig setup, RWA pilot projects.</li>
-                <li><strong>Q4 2026:</strong> Cross-chain bridges (Wormhole, Jupiter), CEX listings.</li>
-            </ul>
-
-            <h3>7. Compliance & Security</h3>
-            <p>EURX is designed with compliance in mind. The contract is verified on Etherscan. The Institutional Vault is secured by Gnosis Safe multisig. All RWA projects are subject to third-party audits. EURX does not claim to be a regulated stablecoin; it is a utility token for the Ecosystem 123 network.</p>
         </div>
 
         <div style="text-align: center; margin-top: 40px;">

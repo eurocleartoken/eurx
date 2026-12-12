@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Eco Exit — Ecosystem 123</title><link rel="stylesheet" href="style.css"></head>
+<body>
+    <div class="marquee-top"><div class="marquee-content"><span>ECO EXIT</span><span>CARBON CREDITS</span><span>RENEWABLE ENERGY</span></div></div>
+    <header>
+        <div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div>
+        <nav><a href="index.html">Home</a><a href="swaps.html">Swaps</a><a href="rwa.html">RWA</a><a href="marketplace.html">Marketplace</a><a href="stocks.html">Stocks</a><a href="eco-exit.html" class="active">Eco Exit</a><a href="fintech.html">Fintech</a><a href="swift-sepa.html">SWIFT/SEPA</a><a href="ten.html">€TEN</a><a href="eurx.html">EURX</a></nav>
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+    </header>
+    <main class="hero">
+        <h1>🌱 <span class="gold-text">Eco Exit</span></h1>
+        <p class="subtitle">Invest in the planet's recovery and carbon markets.</p>
+    </main>
+    <section class="grid-section">
+        <div class="card"><h2>🌳 Carbon Credits</h2><p>Trade verified carbon offsets on global registries.</p><a href="https://www.goldstandard.org/" target="_blank" class="btn-gold">Gold Standard →</a><a href="https://www.verra.org/" target="_blank" class="btn-neon" style="margin-top:8px;">Verra →</a></div>
+        <div class="card"><h2>☀️ Renewable Energy</h2><p>Invest in solar and wind farms.</p><a href="https://www.irena.org/" target="_blank" class="btn-gold">IRENA →</a><a href="https://www.tesla.com/solar" target="_blank" class="btn-neon" style="margin-top:8px;">Tesla Solar →</a></div>
+        <div class="card"><h2>💧 Water Tech</h2><p>Desalination and purification projects.</p><a href="https://www.ide-tech.com/" target="_blank" class="btn-gold">IDE Tech →</a><a href="https://www.xylem.com/" target="_blank" class="btn-neon" style="margin-top:8px;">Xylem →</a></div>
+        <div class="card"><h2>♻️ Recycling</h2><p>Circular economy and waste management.</p><a href="https://www.terracycle.com/" target="_blank" class="btn-gold">TerraCycle →</a><a href="https://ellenmacarthurfoundation.org/" target="_blank" class="btn-neon" style="margin-top:8px;">Ellen MacArthur →</a></div>
+    </section>
+    <footer><p>© 2026 Ecosystem 123.</p></footer>
+    <script>
+        const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; }
+        toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });
+    </script>
+</body>
+</html>

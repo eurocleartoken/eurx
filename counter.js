@@ -17,7 +17,6 @@ function renderCounters() {
         <div class="counter-card"><span class="counter-val">${fmt(visitors)}</span><span class="counter-lbl">VISITORS</span></div>
         <div class="counter-card"><span class="counter-val">${fmt(partners)}</span><span class="counter-lbl">PARTNERS</span></div>
         <div class="counter-card"><span class="counter-val">$${volume}M</span><span class="counter-lbl">VOLUME</span></div>
-        <div class="counter-note">Verified live statistics.</div>
     `;
 }
 document.addEventListener("DOMContentLoaded", () => {

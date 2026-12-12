@@ -2,10 +2,29 @@
 <html lang="en">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RWA — Ecosystem 123</title><link rel="stylesheet" href="style.css"></head>
 <body>
-    <header><div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div><nav><a href="index.html">Home</a><a href="swaps.html">Swaps</a><a href="rwa.html" class="active">RWA</a><a href="marketplace.html">Marketplace</a><a href="stocks.html">Stocks</a><a href="eco-exit.html">Eco Exit</a><a href="fintech.html">Fintech</a><a href="swift-sepa.html">SWIFT/SEPA</a><a href="ten.html">€TEN</a><a href="eurx.html">EURX</a></nav><button id="theme-toggle" class="theme-btn">🌙</button></header>
-    <main class="hero"><h1>🏭 <span class="neon-text">Real World Assets</span></h1><p class="subtitle">Tokenized energy, ecology, and infrastructure.</p>
-    <div class="card" style="max-width:600px; margin:40px auto; text-align:left;"><h2>Active Projects</h2><ul style="color:var(--muted); line-height:1.8; margin-left:20px;"><li>ekibastuz-gres-1 ($150M)</li><li>bishkek-tec ($50M)</li><li>nurek-hpp ($500M)</li></ul></div></main>
-    <footer><p>© 2026 Ecosystem 123.</p></footer>
-    <script>const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme'); if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; } toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });</script>
+    <div class="marquee-top"><div class="marquee-content"><span>REAL WORLD ASSETS</span><span>INFRASTRUCTURE</span><span>ENERGY</span><span>REAL ESTATE</span><span>PRECIOUS METALS</span></div></div>
+    <header>
+        <div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div>
+        <nav><a href="index.html">Home</a><a href="swaps.html">Swaps</a><a href="rwa.html" class="active">RWA</a><a href="marketplace.html">Marketplace</a><a href="stocks.html">Stocks</a><a href="eco-exit.html">Eco Exit</a><a href="fintech.html">Fintech</a><a href="swift-sepa.html">SWIFT/SEPA</a><a href="ten.html">€TEN</a><a href="eurx.html">EURX</a></nav>
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+    </header>
+    <main class="hero">
+        <h1>🏭 <span class="gold-text">Real World Assets</span></h1>
+        <p class="subtitle">The ultimate RWA gateway. Tokenized infrastructure, energy, and physical commodities.</p>
+    </main>
+    <section class="grid-section">
+        <div class="card"><h2>⚡ Energy Infrastructure</h2><p>Gas purification, CCGT upgrades, and hydro rehabilitation.</p><a href="https://www.siemens-energy.com/" target="_blank" class="btn-gold">Siemens Energy →</a><a href="https://www.ge.com/" target="_blank" class="btn-neon" style="margin-top:8px;">GE →</a></div>
+        <div class="card"><h2>🏗️ Heavy Industry</h2><p>Steel plants, cement factories, and mining operations.</p><a href="https://www.arcelormittal.com/" target="_blank" class="btn-gold">ArcelorMittal →</a><a href="https://www.riotinto.com/" target="_blank" class="btn-neon" style="margin-top:8px;">Rio Tinto →</a></div>
+        <div class="card"><h2>💎 Precious Metals Vault</h2><p>Tokenized gold, silver, and platinum reserves.</p><a href="https://www.lbma.org.uk/" target="_blank" class="btn-gold">LBMA →</a><a href="https://www.brinks.com/" target="_blank" class="btn-neon" style="margin-top:8px;">Brink's →</a></div>
+        <div class="card"><h2>🏙️ Real Estate</h2><p>Commercial and residential tokenization.</p><a href="https://www.blackrock.com/" target="_blank" class="btn-gold">BlackRock →</a><a href="https://www.cbre.com/" target="_blank" class="btn-neon" style="margin-top:8px;">CBRE →</a></div>
+        <div class="card"><h2>🚢 Shipping & Logistics</h2><p>Maritime assets and supply chain finance.</p><a href="https://www.maersk.com/" target="_blank" class="btn-gold">Maersk →</a><a href="https://www.msc.com/" target="_blank" class="btn-neon" style="margin-top:8px;">MSC →</a></div>
+        <div class="card"><h2>🌾 Agriculture</h2><p>Farms, livestock, and agricultural tech.</p><a href="https://www.cargill.com/" target="_blank" class="btn-gold">Cargill →</a><a href="https://www.adm.com/" target="_blank" class="btn-neon" style="margin-top:8px;">ADM →</a></div>
+    </section>
+    <footer><p>© 2026 Ecosystem 123. All links lead to real platforms.</p></footer>
+    <script>
+        const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; }
+        toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });
+    </script>
 </body>
 </html>

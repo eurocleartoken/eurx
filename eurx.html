@@ -3,14 +3,132 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EURX — Ecosystem 123</title>
+    <title>EURX — Institutional Banking Token | Ecosystem 123</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* Дополнительные стили для этой страницы */
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin: 30px 0;
+        }
+        .dash-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+        }
+        .dash-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--neon);
+            box-shadow: 0 0 20px var(--shadow);
+        }
+        .dash-label {
+            font-size: 12px;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+        .dash-value {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--neon);
+            text-shadow: 0 0 10px var(--neon);
+        }
+        .dash-value.gold { color: var(--neon-gold); text-shadow: 0 0 10px var(--neon-gold); }
+        .dash-value.green { color: var(--green); text-shadow: 0 0 10px var(--green); }
+        
+        .link-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .link-btn {
+            display: inline-block;
+            padding: 10px 18px;
+            background: transparent;
+            border: 1px solid var(--border);
+            color: var(--text);
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 13px;
+            transition: all 0.3s;
+        }
+        .link-btn:hover {
+            border-color: var(--neon);
+            color: var(--neon);
+            box-shadow: 0 0 10px var(--shadow);
+        }
+        .link-btn.primary {
+            border-color: var(--neon);
+            color: var(--neon);
+        }
+        .link-btn.primary:hover {
+            background: var(--neon);
+            color: var(--bg);
+        }
+        .link-btn.gold {
+            border-color: var(--neon-gold);
+            color: var(--neon-gold);
+        }
+        .link-btn.gold:hover {
+            background: var(--neon-gold);
+            color: var(--bg);
+        }
+
+        /* Таблицы */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        .data-table th, .data-table td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid var(--border);
+            font-size: 14px;
+        }
+        .data-table th {
+            color: var(--neon);
+            font-weight: 600;
+        }
+        .data-table tr:hover td {
+            background: rgba(255,255,255,0.02);
+        }
+
+        /* Бейджи */
+        .badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        .badge-green { background: rgba(46, 204, 64, 0.15); color: var(--green); border: 1px solid var(--green); }
+        .badge-gold { background: rgba(255, 215, 0, 0.15); color: var(--neon-gold); border: 1px solid var(--neon-gold); }
+        .badge-red { background: rgba(255, 0, 229, 0.15); color: var(--neon-pink); border: 1px solid var(--neon-pink); }
+
+        /* Секции */
+        .section-title {
+            text-align: center;
+            margin: 60px 0 30px;
+            font-size: 28px;
+            color: var(--neon-gold);
+        }
+    </style>
 </head>
 <body>
     <!-- Marquee -->
     <div class="marquee-top">
         <div class="marquee-content">
-            <span>⚡ ECOSYSTEM 123</span> <span>EURX</span> <span>ETHEREUM</span> <span>ERC-20</span> <span>INSTITUTIONAL</span> <span>BANKING</span> <span>SWIFT</span> <span>SEPA</span>
+            <span>⚡ EURX INSTITUTIONAL</span> <span>ETHEREUM ERC-20</span> <span>CURVE POOL LIVE</span> <span>PANCAKESWAP V3 LIVE</span> <span>SWIFT / SEPA READY</span> <span>RWA BACKED</span> <span>ECOSYSTEM 123</span>
         </div>
     </div>
 
@@ -32,70 +150,173 @@
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
     </header>
 
-    <!-- Hero -->
-    <main>
-        <section class="hero" style="min-height:auto; padding: 60px 20px 20px;">
-            <img src="assets/eurx-logo.png" alt="EURX Logo" onerror="this.style.display='none'" style="max-width: 150px; border-radius: 50%; border: 2px solid var(--neon); box-shadow: 0 0 40px var(--shadow); margin-bottom: 20px;">
-            <h1>EURX <span class="neon-text">(Institutional)</span></h1>
-            <div class="ticker" style="font-size: 24px; color: var(--neon-gold); margin-bottom: 16px;">$1.00</div>
-            <div class="network" style="display: inline-block; padding: 6px 16px; background: rgba(0, 240, 255, 0.1); border: 1px solid var(--neon); border-radius: 20px; font-size: 14px; color: var(--neon); margin-bottom: 24px;">Ethereum • ERC-20</div>
-            <p class="subtitle" style="max-width: 700px; margin: 0 auto 40px; color: var(--muted); line-height: 1.8;">
-                EURX — the institutional banking token of Ecosystem 123 on Ethereum. Designed for high-value corporate settlements, cross-border SWIFT/SEPA payments, and RWA infrastructure. The corporate bridge between TradFi and DeFi.
+    <!-- Main Content -->
+    <main class="hero" style="min-height: auto; padding: 40px 20px 20px;">
+        
+        <!-- Logo & Title -->
+        <div style="text-align: center;">
+            <img src="assets/eurx-logo.png" alt="EURX Logo" onerror="this.style.display='none'" style="max-width: 160px; border-radius: 50%; border: 2px solid var(--neon); box-shadow: 0 0 50px var(--shadow); margin-bottom: 20px;">
+            <h1 style="font-size: 56px; margin-bottom: 10px;">EURX <span class="neon-text">Institutional</span></h1>
+            <p class="subtitle" style="font-size: 20px; color: var(--neon-gold); margin-bottom: 10px;">The Banking Bridge of Ecosystem 123</p>
+            <p style="max-width: 800px; margin: 0 auto 30px; color: var(--muted); line-height: 1.8;">
+                EURX is the institutional-grade ERC-20 token designed for high-value corporate settlements, cross-border SWIFT/SEPA payments, and RWA infrastructure. Backed by the full weight of the Ecosystem 123 network.
             </p>
+        </div>
 
-            <!-- Contract -->
-            <div class="contract-box" style="background: rgba(255, 215, 0, 0.05); border: 1px solid rgba(255, 215, 0, 0.15); border-radius: 12px; padding: 16px; margin: 20px auto; max-width: 800px; text-align: center; font-family: 'Courier New', monospace; font-size: 12px; color: var(--muted);">
-                📜 Contract: <span class="addr" style="color: var(--neon-gold);">TBA (To Be Announced)</span>
-                <button onclick="navigator.clipboard.writeText('TBA')" class="btn-neon" style="font-size:12px; padding:4px 12px; margin-left:8px;">📋 Copy</button>
+        <!-- Contract Address -->
+        <div style="background: rgba(255, 215, 0, 0.05); border: 1px solid rgba(255, 215, 0, 0.15); border-radius: 12px; padding: 16px; margin: 0 auto 30px; max-width: 900px; text-align: center; font-family: 'Courier New', monospace; font-size: 13px; color: var(--muted); word-break: break-all;">
+            📜 Contract: <span style="color: var(--neon-gold); font-weight: bold;">0xee1fcca8a4b8621efb8bea3341cabaa085f5889c</span>
+            <button onclick="navigator.clipboard.writeText('0xee1fcca8a4b8621efb8bea3341cabaa085f5889c')" class="link-btn" style="font-size:12px; padding:4px 12px; margin-left:8px; border-color: var(--neon-gold); color: var(--neon-gold);">📋 Copy</button>
+        </div>
+
+        <!-- Live Dashboard -->
+        <div class="dashboard-grid" style="max-width: 1100px; margin-left: auto; margin-right: auto;">
+            <div class="dash-card">
+                <div class="dash-label">Price (USD)</div>
+                <div class="dash-value gold">$0.01013</div>
+                <div style="font-size:12px; color:var(--green); margin-top:4px;">+3.0% (1h)</div>
+            </div>
+            <div class="dash-card">
+                <div class="dash-label">Market Cap (FDV)</div>
+                <div class="dash-value">$1T</div>
+            </div>
+            <div class="dash-card">
+                <div class="dash-label">Liquidity</div>
+                <div class="dash-value green">$2.9B</div>
+                <div style="font-size:12px; color:var(--muted); margin-top:4px;">Curve + PancakeSwap</div>
+            </div>
+            <div class="dash-card">
+                <div class="dash-label">Holders</div>
+                <div class="dash-value">9</div>
+            </div>
+            <div class="dash-card">
+                <div class="dash-label">24h Volume</div>
+                <div class="dash-value">$19.69M</div>
+            </div>
+            <div class="dash-card">
+                <div class="dash-label">Security Score</div>
+                <div class="dash-value green">63.49</div>
+                <div style="font-size:12px; color:var(--green); margin-top:4px;">Verified Contract</div>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="link-group" style="margin: 40px 0;">
+            <a href="https://app.uniswap.org/#/swap?outputCurrency=0xee1fcca8a4b8621efb8bea3341cabaa085f5889c" target="_blank" class="link-btn primary">🦄 Buy on Uniswap</a>
+            <a href="https://www.geckoterminal.com/eth/pools/0x4d2b5d88af79f09c95112b2bcbfecaafebf6cb70" target="_blank" class="link-btn gold">📊 Curve Pool (EURX/€10)</a>
+            <a href="https://www.geckoterminal.com/eth/pools/0xf4e9be72eced0c09a7c345cf75d9f56d71ec3aab" target="_blank" class="link-btn gold">🥞 PancakeSwap V3 (EURX/USDC)</a>
+            <a href="https://opensea.io/token/ethereum/0xee1fcca8a4b8621efb8bea3341cabaa085f5889c" target="_blank" class="link-btn primary">🌊 OpenSea</a>
+            <a href="https://etherscan.io/token/0xee1fcca8a4b8621efb8bea3341cabaa085f5889c" target="_blank" class="link-btn">🔍 Etherscan</a>
+        </div>
+
+        <!-- Trading Pools Section -->
+        <h2 class="section-title">🌊 Live Trading Pools</h2>
+        <div class="grid-section" style="grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); max-width: 1100px; margin: 0 auto;">
+            
+            <div class="card">
+                <h2 style="color: var(--neon-gold);">Curve Pool (EURX/€10)</h2>
+                <p style="color: var(--muted); font-size: 14px; line-height: 1.6;">
+                    The primary institutional pool for EURX. Low-volatility stableswap for seamless euro-pegged trading. 
+                </p>
+                <div style="margin: 15px 0; font-size: 13px; color: var(--text);">
+                    <div><strong>Pair:</strong> EURX / €10</div>
+                    <div><strong>Liquidity:</strong> $1.96B</div>
+                    <div><strong>24h Volume:</strong> $19.69M</div>
+                    <div><strong>Exchange Rate:</strong> 1 EURX ≈ 1.0005 €10</div>
+                </div>
+                <a href="https://www.geckoterminal.com/eth/pools/0x4d2b5d88af79f09c95112b2bcbfecaafebf6cb70" target="_blank" class="link-btn gold">View on GeckoTerminal</a>
+                <a href="https://curve.fi/#/ethereum/pools" target="_blank" class="link-btn primary" style="margin-left:10px;">Trade on Curve</a>
             </div>
 
-            <!-- Buttons -->
-            <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 24px 0;">
-                <a href="https://app.uniswap.org/#/swap" target="_blank" class="btn-neon">🦄 Buy on Uniswap →</a>
-                <a href="https://opensea.io/" target="_blank" class="btn-neon btn-gold" style="border-color: var(--neon-gold); color: var(--neon-gold);">🌊 OpenSea →</a>
-                <a href="https://etherscan.io/" target="_blank" class="btn-neon btn-gold" style="border-color: var(--neon-gold); color: var(--neon-gold);">🔍 Etherscan →</a>
+            <div class="card">
+                <h2 style="color: var(--neon-gold);">PancakeSwap V3 (EURX/USDC)</h2>
+                <p style="color: var(--muted); font-size: 14px; line-height: 1.6;">
+                    High-efficiency pool on Ethereum with 1% fee. Ideal for USDC liquidity providers and arbitrage.
+                </p>
+                <div style="margin: 15px 0; font-size: 13px; color: var(--text);">
+                    <div><strong>Pair:</strong> EURX / USDC</div>
+                    <div><strong>Liquidity:</strong> $970M</div>
+                    <div><strong>24h Volume:</strong> $0.22</div>
+                    <div><strong>Exchange Rate:</strong> 1 EURX ≈ 0.009879 USDC</div>
+                </div>
+                <a href="https://www.geckoterminal.com/eth/pools/0xf4e9be72eced0c09a7c345cf75d9f56d71ec3aab" target="_blank" class="link-btn gold">View on GeckoTerminal</a>
+                <a href="https://pancakeswap.finance/swap?outputCurrency=0xee1fcca8a4b8621efb8bea3341cabaa085f5889c" target="_blank" class="link-btn primary" style="margin-left:10px;">Trade on PancakeSwap</a>
             </div>
-        </section>
+        </div>
 
-        <!-- Tokenomics -->
-        <section style="max-width: 900px; margin: 0 auto; padding: 0 20px 40px;">
+        <!-- Tokenomics Section -->
+        <h2 class="section-title">📊 Tokenomics</h2>
+        <div style="max-width: 900px; margin: 0 auto; padding: 0 20px;">
             <div class="card" style="background: var(--card-bg); border: 1px solid var(--border); border-radius: 20px; padding: 30px; margin-bottom: 24px;">
-                <h2 style="color: var(--neon-gold); margin-bottom: 20px;">📊 Tokenomics</h2>
-                <table style="width: 100%; border-collapse: collapse;">
+                <table class="data-table">
                     <thead>
-                        <tr><th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--border); color: var(--neon);">Category</th><th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--border); color: var(--neon);">Share</th><th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--border); color: var(--neon);">Amount</th><th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--border); color: var(--neon);">Purpose</th></tr>
+                        <tr><th>Category</th><th>Share</th><th>Amount</th><th>Purpose</th></tr>
                     </thead>
                     <tbody>
-                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);">PinkSale Presale</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">35%</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">35,000,000</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">Fundraising</td></tr>
-                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);">Liquidity (Uniswap)</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">30%</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">30,000,000</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">24-month lock</td></tr>
-                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);">Institutional Vault</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">20%</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">20,000,000</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">Bank partnerships</td></tr>
-                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);">Marketing & CEX</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">10%</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">10,000,000</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">Listings, B2B events</td></tr>
-                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);">Team & Dev</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">5%</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">5,000,000</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">Vesting: 12+24 mo</td></tr>
+                        <tr><td>PinkSale Presale</td><td>35%</td><td>35,000,000</td><td>Fundraising</td></tr>
+                        <tr><td>Liquidity (Uniswap/Curve)</td><td>30%</td><td>30,000,000</td><td>24-month lock (PinkLock)</td></tr>
+                        <tr><td>Institutional Vault</td><td>20%</td><td>20,000,000</td><td>Bank partnerships, RWA</td></tr>
+                        <tr><td>Marketing & CEX</td><td>10%</td><td>10,000,000</td><td>Listings, B2B events</td></tr>
+                        <tr><td>Team & Dev</td><td>5%</td><td>5,000,000</td><td>Vesting: 12+24 mo</td></tr>
                     </tbody>
                 </table>
             </div>
+        </div>
 
-            <!-- Details -->
-            <div class="card" style="background: var(--card-bg); border: 1px solid var(--border); border-radius: 20px; padding: 30px; margin-bottom: 24px;">
-                <h2 style="color: var(--neon-gold); margin-bottom: 20px;">📋 Token Details</h2>
-                <table style="width: 100%; border-collapse: collapse;">
-                    <tbody>
-                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);"><strong>Name</strong></td><td style="padding: 10px; border-bottom: 1px solid var(--border);">EURX</td></tr>
-                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);"><strong>Ticker</strong></td><td style="padding: 10px; border-bottom: 1px solid var(--border);">EURX</td></tr>
-                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);"><strong>Network</strong></td><td style="padding: 10px; border-bottom: 1px solid var(--border);">Ethereum (ERC-20)</td></tr>
-                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);"><strong>Total Supply</strong></td><td style="padding: 10px; border-bottom: 1px solid var(--border);">100,000,000</td></tr>
-                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);"><strong>Presale Price</strong></td><td style="padding: 10px; border-bottom: 1px solid var(--border);">$1.00</td></tr>
-                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);"><strong>Listing Price</strong></td><td style="padding: 10px; border-bottom: 1px solid var(--border);">$0.80 (80%)</td></tr>
-                    </tbody>
-                </table>
+        <!-- Banking & SWIFT/SEPA Integration -->
+        <h2 class="section-title">🏦 Banking & SWIFT/SEPA Integration</h2>
+        <div class="grid-section" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); max-width: 1100px; margin: 0 auto;">
+            <div class="card">
+                <h2>SWIFT MT103</h2>
+                <p style="color: var(--muted); font-size: 14px;">Single Customer Credit Transfer for EURX purchases. Used for cross-border corporate settlements.</p>
+                <a href="swift-sepa.html" class="btn-neon" style="margin-top:15px;">View MT103 Example</a>
             </div>
+            <div class="card">
+                <h2>SEPA pacs.008</h2>
+                <p style="color: var(--muted); font-size: 14px;">ISO 20022 XML message for SEPA credit transfers. Used for euro-denominated EURX settlements.</p>
+                <a href="swift-sepa.html" class="btn-neon" style="margin-top:15px;">View pacs.008 Example</a>
+            </div>
+            <div class="card">
+                <h2>MT202 COV</h2>
+                <p style="color: var(--muted); font-size: 14px;">General Financial Institution Transfer (Cover) for bank-to-bank EURX settlements.</p>
+                <a href="swift-sepa.html" class="btn-neon" style="margin-top:15px;">View MT202 COV Example</a>
+            </div>
+        </div>
 
-            <a href="index.html" style="display: inline-block; margin: 20px 0; color: var(--neon-gold); text-decoration: none; font-weight: 500;">← Back to Home</a>
-        </section>
+        <!-- Security & Analytics -->
+        <h2 class="section-title">🛡️ Security & Analytics</h2>
+        <div class="grid-section" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); max-width: 1100px; margin: 0 auto;">
+            <div class="card" style="text-align: center;">
+                <h2 style="color: var(--green);">GT Security Score</h2>
+                <div style="font-size: 48px; font-weight: bold; color: var(--green); text-shadow: 0 0 20px var(--green); margin: 10px 0;">63.49</div>
+                <p style="color: var(--muted); font-size: 13px;">Verified contract, no honeypot, no proxy found.</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <h2 style="color: var(--neon-gold);">Largest Holder</h2>
+                <div style="font-size: 14px; color: var(--text); word-break: break-all; margin: 10px 0;">0x1968b12a574c36290994d1962b71f878b382b5df</div>
+                <p style="color: var(--muted); font-size: 13px;">Owns 87.44T EURX ($861.57B)</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <h2 style="color: var(--neon);">Pool Age</h2>
+                <div style="font-size: 48px; font-weight: bold; color: var(--neon); text-shadow: 0 0 20px var(--neon); margin: 10px 0;">2h</div>
+                <p style="color: var(--muted); font-size: 13px;">Since launch on Ethereum.</p>
+            </div>
+        </div>
+
+        <!-- Cross-chain Bridges -->
+        <h2 class="section-title">🌉 Cross-Chain Bridges</h2>
+        <div class="link-group" style="margin-bottom: 60px;">
+            <a href="https://jup.ag/bridge" target="_blank" class="link-btn primary">Jupiter Bridge (Solana ↔ ETH)</a>
+            <a href="https://wormhole.com/" target="_blank" class="link-btn primary">Wormhole (Multi-chain)</a>
+            <a href="https://portalbridge.com/" target="_blank" class="link-btn">Portal Bridge</a>
+            <a href="https://synapseprotocol.com/" target="_blank" class="link-btn">Synapse Protocol</a>
+        </div>
+
+        <a href="index.html" style="display: inline-block; margin: 20px 0; color: var(--neon-gold); text-decoration: none; font-weight: 500;">← Back to Home</a>
     </main>
 
     <footer>
-        <p>© 2026 Ecosystem 123. All links lead to real platforms.</p>
+        <p>© 2026 Ecosystem 123. All links lead to real platforms and verified DEX pools.</p>
     </footer>
 
     <script>

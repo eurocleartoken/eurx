@@ -1,31 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Swaps — Ecosystem 123</title><link rel="stylesheet" href="style.css"></head>
-<body>
-    <div class="marquee-top"><div class="marquee-content"><span>SWAPS</span><span>JUPITER</span><span>PANCAKESWAP</span><span>UNISWAP</span><span>CURVE</span></div></div>
-    <header>
-        <div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div>
-        <nav><a href="index.html">Home</a><a href="swaps.html" class="active">Swaps</a><a href="rwa.html">RWA</a><a href="marketplace.html">Marketplace</a><a href="stocks.html">Stocks</a><a href="eco-exit.html">Eco Exit</a><a href="fintech.html">Fintech</a><a href="swift-sepa.html">SWIFT/SEPA</a><a href="ten.html">€TEN</a><a href="eurx.html">EURX</a></nav>
-        <button id="theme-toggle" class="theme-btn">🌙</button>
-    </header>
-    <main class="hero"><h1>🔄 <span class="gold-text">Swaps</span></h1><p class="subtitle">Instant exchange across Solana, BSC & Ethereum.</p></main>
-    <section class="grid-section">
-        <div class="card"><h2>☀️ Solana</h2><p>Swap €11, €12, $EXITS, €ECO.</p><a href="https://jup.ag/swap" target="_blank" class="btn-gold">Jupiter →</a></div>
-        <div class="card"><h2>🟡 BSC</h2><p>Swap SIX, SEVEN, NINE, SIXTY.</p><a href="https://pancakeswap.finance/swap" target="_blank" class="btn-gold">PancakeSwap →</a></div>
-        <div class="card"><h2>🔷 Ethereum</h2><p>Swap TEN, FORTY, EURX.</p><a href="https://app.uniswap.org/#/swap" target="_blank" class="btn-gold">Uniswap →</a><a href="https://curve.fi/" target="_blank" class="btn-neon" style="margin-top:8px;">Curve →</a></div>
-        <div class="card"><h2>🌉 Bridges</h2><p>Move assets across chains.</p><a href="https://jup.ag/bridge" target="_blank" class="btn-neon">Jupiter Bridge →</a></div>
-    </section>
-    <div style="max-width: 900px; margin: 0 auto 50px; padding: 0 20px;">
-        <h2 style="color: var(--neon-gold); text-align: center; margin-bottom: 20px;">📺 Live: Bloomberg Business News (USA)</h2>
-        <div style="border: 1px solid var(--neon-gold); border-radius: 16px; overflow: hidden; box-shadow: 0 0 30px var(--gold-glow);">
-            <iframe width="100%" height="500" src="https://www.youtube.com/embed/iEpJwprxDdk?autoplay=0&mute=1" title="Bloomberg Live" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        </div>
-    </div>
-    <footer><p>© 2026 Ecosystem 123.</p></footer>
-    <script>
-        const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme');
-        if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; }
-        toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });
-    </script>
-</body>
-</html>
+<div style="max-width: 900px; margin: 0 auto 50px; padding: 0 20px; text-align: center;">
+    <h2 style="color: var(--neon-gold); margin-bottom: 20px;">📺 Live: Bloomberg Business News (USA)</h2>
+    <p style="color: var(--muted); margin-bottom: 20px;">Bloomberg не разрешает встраивание на сторонние сайты. Нажми кнопку ниже, чтобы смотреть прямой эфир на YouTube.</p>
+    <a href="https://www.youtube.com/@markets/live" target="_blank" class="btn-gold" style="font-size: 18px; padding: 15px 30px;">Смотреть Bloomberg Live на YouTube →</a>
+</div>

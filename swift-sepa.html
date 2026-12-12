@@ -1,118 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SWIFT / SEPA — Ecosystem 123</title><link rel="stylesheet" href="style.css">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SWIFT/SEPA — Ecosystem 123</title><link rel="stylesheet" href="style.css">
 <style>
-.code-box { background: rgba(0,0,0,0.5); border: 1px solid var(--neon-gold); border-radius: 8px; padding: 20px; font-family: 'Courier New', monospace; font-size: 12px; color: #e0e6ff; white-space: pre-wrap; overflow-x: auto; line-height: 1.6; box-shadow: inset 0 0 20px rgba(255,215,0,0.05); }
-.code-box .tag { color: var(--neon-gold); font-weight: bold; }
-.code-box .value { color: var(--neon); }
-.code-box .comment { color: #5A649A; font-style: italic; }
-.form-block { background: var(--card-bg); border: 1px solid var(--neon-gold); border-radius: 16px; padding: 24px; margin-bottom: 30px; box-shadow: 0 0 20px var(--gold-glow); }
-.form-group input { width: 100%; padding: 10px; background: rgba(0,0,0,0.2); border: 1px solid var(--border); border-radius: 8px; color: var(--text); margin-bottom: 10px; }
+.code-box { background: rgba(0,0,0,0.5); border: 1px solid var(--neon-gold); border-radius: 8px; padding: 20px; font-family: 'Courier New', monospace; font-size: 12px; color: #e0e6ff; white-space: pre-wrap; overflow-x: auto; line-height: 1.6; }
+.code-box .tag { color: var(--neon-gold); font-weight: bold; } .code-box .value { color: var(--neon); } .code-box .comment { color: #5A649A; font-style: italic; }
 </style>
 </head>
 <body>
-    <div class="marquee-top"><div class="marquee-content"><span>SWIFT MT103</span><span>MT202 COV</span><span>MT940</span><span>ISO 20022 pacs.008</span><span>camt.053</span></div></div>
+    <div class="marquee-top"><div class="marquee-content"><span>SWIFT MT103</span><span>MT202 COV</span><span>ISO 20022</span><span>SEPA</span></div></div>
     <header>
         <div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div>
         <nav><a href="index.html">Home</a><a href="swaps.html">Swaps</a><a href="rwa.html">RWA</a><a href="marketplace.html">Marketplace</a><a href="stocks.html">Stocks</a><a href="eco-exit.html">Eco Exit</a><a href="fintech.html">Fintech</a><a href="swift-sepa.html" class="active">SWIFT/SEPA</a><a href="ten.html">€TEN</a><a href="eurx.html">EURX</a></nav>
         <button id="theme-toggle" class="theme-btn">🌙</button>
     </header>
     <main class="hero" style="padding: 40px 20px; max-width: 1000px; margin: 0 auto;">
-        <h1>🏦 <span class="gold-text">SWIFT / SEPA Standards</span></h1>
-        <p class="subtitle">Full MT and MX message structures for Ecosystem 123 institutional flows.</p>
+        <h1>🏦 <span class="gold-text">SWIFT / SEPA</span></h1>
+        <p class="subtitle">Full MT and MX message structures.</p>
         
-        <div class="form-block">
-            <h3 style="color:var(--neon-gold); margin-bottom:15px;">Dynamic Sender Details</h3>
-            <div class="form-group"><input type="text" id="sender-name" value="JOHN DOE"></div>
-            <div class="form-group"><input type="text" id="sender-account" value="123456789"></div>
-            <div class="form-group"><input type="text" id="sender-bic" value="CHASUS33XXX"></div>
-        </div>
-
         <div class="card" style="text-align: left; margin-bottom: 24px;">
-            <h2 style="color:var(--neon-gold);">1. MT103 — Single Customer Credit Transfer (Purchase of EURX)</h2>
+            <h2 style="color:var(--neon-gold);">1. MT103 — Customer Transfer</h2>
             <div class="code-box">
-<span class="comment">// Sender to Ecosystem 123 Treasury via SWIFT</span>
 <span class="tag">:20:</span><span class="value">REF-EURX-2026-001</span>
-<span class="tag">:23B:</span><span class="value">CRED</span>
 <span class="tag">:32A:</span><span class="value">261213USD50000,00</span>
-<span class="tag">:50K:</span><span class="value">/<span class="dynamic" id="mt103-account">123456789</span></span>
-<span class="value"><span class="dynamic" id="mt103-name">JOHN DOE</span></span>
-<span class="value">123 MAIN STREET</span>
-<span class="value">NEW YORK, US</span>
-<span class="tag">:52A:</span><span class="value"><span class="dynamic" id="mt103-bic">CHASUS33XXX</span></span>
-<span class="tag">:57A:</span><span class="value">BARCGB22XXX</span> <span class="comment">// Ecosystem 123 Treasury Bank (Barclays)</span>
-<span class="tag">:59:</span><span class="value">/987654321</span>
-<span class="value">ECOSYSTEM 123 TREASURY</span>
-<span class="value">10 DOWNING STREET</span>
-<span class="value">LONDON, UK</span>
-<span class="tag">:70:</span><span class="value">PURCHASE OF EURX TOKENS / INVOICE 2026-001</span>
-<span class="tag">:71A:</span><span class="value">SHA</span>
-<span class="tag">:72:</span><span class="value">/ACC/INSTITUTIONAL SETTLEMENT</span>
-            </div>
-        </div>
-
-        <div class="card" style="text-align: left; margin-bottom: 24px;">
-            <h2 style="color:var(--neon-gold);">2. MT202 COV — General Financial Institution Transfer (Cover)</h2>
-            <div class="code-box">
-<span class="comment">// Bank-to-Bank cover for EURX large settlement</span>
-<span class="tag">:20:</span><span class="value">BANKREF-2026-X99</span>
-<span class="tag">:21:</span><span class="value">REF-EURX-2026-001</span> <span class="comment">// Related Reference (links to MT103)</span>
-<span class="tag">:32A:</span><span class="value">261213EUR45000,00</span>
-<span class="tag">:52A:</span><span class="value"><span class="dynamic" id="mt202-bic">CHASUS33XXX</span></span>
-<span class="tag">:53A:</span><span class="value">DEUTDEFFXXX</span> <span class="comment">// Correspondent Bank</span>
+<span class="tag">:50K:</span><span class="value">/123456789 JOHN DOE</span>
 <span class="tag">:57A:</span><span class="value">BARCGB22XXX</span>
-<span class="tag">:58A:</span><span class="value">BARCGB22XXX</span>
-<span class="tag">:72:</span><span class="value">/INS/PROCESSED VIA ECOSYSTEM 123</span>
+<span class="tag">:59:</span><span class="value">/987654321 ECOSYSTEM 123 TREASURY</span>
+<span class="tag">:70:</span><span class="value">PURCHASE OF EURX TOKENS</span>
             </div>
         </div>
-
         <div class="card" style="text-align: left; margin-bottom: 24px;">
-            <h2 style="color:var(--neon-gold);">3. ISO 20022 pacs.008 — SEPA Credit Transfer (EURX)</h2>
+            <h2 style="color:var(--neon-gold);">2. pacs.008 — SEPA Credit Transfer</h2>
             <div class="code-box">
-&lt;<span class="tag">Document</span> xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08"&gt;
-  &lt;<span class="tag">FIToFICstmrCdtTrf</span>&gt;
-    &lt;<span class="tag">GrpHdr</span>&gt;
-      &lt;<span class="tag">MsgId</span>&gt;<span class="value">SEPA-EURX-2026-001</span>&lt;/<span class="tag">MsgId</span>&gt;
-      &lt;<span class="tag">CreDtTm</span>&gt;<span class="value">2026-12-13T14:30:00Z</span>&lt;/<span class="tag">CreDtTm</span>&gt;
-      &lt;<span class="tag">NbOfTxs</span>&gt;<span class="value">1</span>&lt;/<span class="tag">NbOfTxs</span>&gt;
-      &lt;<span class="tag">SttlmInf</span>&gt;&lt;<span class="tag">SttlmMtd</span>&gt;<span class="value">CLRG</span>&lt;/<span class="tag">SttlmMtd</span>&gt;&lt;/<span class="tag">SttlmInf</span>&gt;
-    &lt;/<span class="tag">GrpHdr</span>&gt;
-    &lt;<span class="tag">CdtTrfTxInf</span>&gt;
-      &lt;<span class="tag">PmtId</span>&gt;
-        &lt;<span class="tag">InstrId</span>&gt;<span class="value">INSTR-001</span>&lt;/<span class="tag">InstrId</span>&gt;
-        &lt;<span class="tag">EndToEndId</span>&gt;<span class="value">E2E-2026-001</span>&lt;/<span class="tag">EndToEndId</span>&gt;
-      &lt;/<span class="tag">PmtId</span>&gt;
-      &lt;<span class="tag">IntrBkSttlmAmt</span> Ccy="EUR"&gt;<span class="value">25000.00</span>&lt;/<span class="tag">IntrBkSttlmAmt</span>&gt;
-      &lt;<span class="tag">Dbtr</span>&gt;
-        &lt;<span class="tag">Nm</span>&gt;<span class="dynamic" id="pacs-name">JOHN DOE</span>&lt;/<span class="tag">Nm</span>&gt;
-        &lt;<span class="tag">PstlAdr</span>&gt;&lt;<span class="tag">Ctry</span>&gt;<span class="value">US</span>&lt;/<span class="tag">Ctry</span>&gt;&lt;/<span class="tag">PstlAdr</span>&gt;
-      &lt;/<span class="tag">Dbtr</span>&gt;
-      &lt;<span class="tag">DbtrAgt</span>&gt;&lt;<span class="tag">FinInstnId</span>&gt;&lt;<span class="tag">BIC</span>&gt;<span class="dynamic" id="pacs-bic">CHASUS33XXX</span>&lt;/<span class="tag">BIC</span>&gt;&lt;/<span class="tag">FinInstnId</span>&gt;&lt;/<span class="tag">DbtrAgt</span>&gt;
-      &lt;<span class="tag">CdtrAgt</span>&gt;&lt;<span class="tag">FinInstnId</span>&gt;&lt;<span class="tag">BIC</span>&gt;<span class="value">BARCGB22XXX</span>&lt;/<span class="tag">BIC</span>&gt;&lt;/<span class="tag">FinInstnId</span>&gt;&lt;/<span class="tag">CdtrAgt</span>&gt;
-      &lt;<span class="tag">Cdtr</span>&gt;&lt;<span class="tag">Nm</span>&gt;<span class="value">ECOSYSTEM 123 TREASURY</span>&lt;/<span class="tag">Nm</span>&gt;&lt;/<span class="tag">Cdtr</span>&gt;
-      &lt;<span class="tag">RmtInf</span>&gt;&lt;<span class="tag">Ustrd</span>&gt;<span class="value">PURCHASE OF EURX TOKENS</span>&lt;/<span class="tag">Ustrd</span>&gt;&lt;/<span class="tag">RmtInf</span>&gt;
-    &lt;/<span class="tag">CdtTrfTxInf</span>&gt;
-  &lt;/<span class="tag">FIToFICstmrCdtTrf</span>&gt;
-&lt;/<span class="tag">Document</span>&gt;
+&lt;<span class="tag">Document</span>&gt; &lt;<span class="tag">FIToFICstmrCdtTrf</span>&gt;
+  &lt;<span class="tag">CdtTrfTxInf</span>&gt;
+    &lt;<span class="tag">Dbtr</span>&gt;&lt;<span class="tag">Nm</span>&gt;<span class="value">JOHN DOE</span>&lt;/<span class="tag">Nm</span>&gt;&lt;/<span class="tag">Dbtr</span>&gt;
+    &lt;<span class="tag">Cdtr</span>&gt;&lt;<span class="tag">Nm</span>&gt;<span class="value">ECOSYSTEM 123 TREASURY</span>&lt;/<span class="tag">Nm</span>&gt;&lt;/<span class="tag">Cdtr</span>&gt;
+    &lt;<span class="tag">RmtInf</span>&gt;&lt;<span class="tag">Ustrd</span>&gt;<span class="value">PURCHASE OF EURX TOKENS</span>&lt;/<span class="tag">Ustrd</span>&gt;&lt;/<span class="tag">RmtInf</span>&gt;
+  &lt;/<span class="tag">CdtTrfTxInf</span>&gt;
+&lt;/<span class="tag">FIToFICstmrCdtTrf</span>&gt; &lt;/<span class="tag">Document</span>&gt;
             </div>
         </div>
     </main>
+    <div style="max-width: 900px; margin: 0 auto 50px; padding: 0 20px;">
+        <h2 style="color: var(--neon-gold); text-align: center; margin-bottom: 20px;">📺 Live: Sky News Arabia (UAE)</h2>
+        <div style="border: 1px solid var(--neon-gold); border-radius: 16px; overflow: hidden; box-shadow: 0 0 30px var(--gold-glow);">
+            <iframe width="100%" height="500" src="https://www.youtube.com/embed/9Q7Vr3yQYWQ?autoplay=0&mute=1" title="Sky News Arabia Live" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+    </div>
     <footer><p>© 2026 Ecosystem 123.</p></footer>
     <script>
         const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme');
         if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; }
         toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });
-
-        const inputs = { name: document.getElementById('sender-name'), account: document.getElementById('sender-account'), bic: document.getElementById('sender-bic') };
-        function updateExamples() {
-            document.getElementById('mt103-account').textContent = inputs.account.value;
-            document.getElementById('mt103-name').textContent = inputs.name.value;
-            document.getElementById('mt103-bic').textContent = inputs.bic.value;
-            document.getElementById('mt202-bic').textContent = inputs.bic.value;
-            document.getElementById('pacs-name').textContent = inputs.name.value;
-            document.getElementById('pacs-bic').textContent = inputs.bic.value;
-        }
-        Object.values(inputs).forEach(input => input.addEventListener('input', updateExamples));
     </script>
 </body>
 </html>

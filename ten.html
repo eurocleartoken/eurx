@@ -2,15 +2,15 @@
 <html lang="en">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>€TEN — Ecosystem 123</title><link rel="stylesheet" href="style.css">
 <style>
-:root { --bg: #0a0e27; --neon: #00f0ff; --neon-gold: #ffd700; --text: #e0e6ff; --muted: #8a94c8; --border: #1e2350; --card-bg: rgba(26, 30, 65, 0.4); --header-bg: rgba(10, 14, 39, 0.8); --marquee-bg: rgba(0, 240, 255, 0.05); --shadow: rgba(0, 240, 255, 0.15); }
-body.light-theme { --bg: #f0f4ff; --neon: #0066cc; --neon-gold: #b8860b; --text: #1a1e2e; --muted: #4a5578; --border: #c0c8e0; --card-bg: rgba(255,255,255,0.7); --header-bg: rgba(240,244,255,0.9); --marquee-bg: rgba(0,102,204,0.05); --shadow: rgba(0,102,204,0.15); }
+:root { --bg: #050814; --neon: #00f0ff; --neon-gold: #ffd700; --text: #e0e6ff; --muted: #8a94c8; --border: #1e2350; --card-bg: rgba(15, 20, 45, 0.6); --header-bg: rgba(5, 8, 20, 0.85); --marquee-bg: rgba(0, 240, 255, 0.05); --shadow: rgba(0, 240, 255, 0.15); --gold-glow: rgba(255, 215, 0, 0.3); }
+body.light-theme { --bg: #f4f7ff; --neon: #0066cc; --neon-gold: #b8860b; --text: #121626; --muted: #4a5578; --border: #c0c8e0; --card-bg: rgba(255,255,255,0.8); --header-bg: rgba(244,247,255,0.9); --marquee-bg: rgba(0,102,204,0.05); --shadow: rgba(0,102,204,0.15); --gold-glow: rgba(184,134,11,0.2); }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); transition: background 0.4s, color 0.4s; }
 header { display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--header-bg); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
 .logo { font-size: 24px; font-weight: 700; }
 .neon-text { color: var(--neon); text-shadow: 0 0 10px var(--neon); }
 nav a { color: var(--muted); text-decoration: none; margin-left: 15px; font-size: 13px; }
-nav a:hover, nav a.active { color: var(--neon); }
+nav a:hover, nav a.active { color: var(--neon-gold); text-shadow: 0 0 8px var(--neon-gold); }
 .theme-btn { background: transparent; border: 1px solid var(--border); border-radius: 50%; width: 40px; height: 40px; cursor: pointer; color: var(--text); }
 .marquee-top { width: 100%; overflow: hidden; white-space: nowrap; background: var(--marquee-bg); border-bottom: 1px solid var(--neon); padding: 8px 0; font-family: 'Courier New', monospace; font-size: 13px; color: var(--neon); }
 .marquee-content { display: inline-block; animation: scroll 25s linear infinite; }
@@ -25,6 +25,8 @@ th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--border)
 th { color: var(--neon); }
 .btn-neon { display: inline-block; padding: 10px 20px; background: transparent; border: 1px solid var(--neon); color: var(--neon); text-decoration: none; border-radius: 8px; font-size: 14px; font-weight: 600; margin: 5px; }
 .btn-neon:hover { background: var(--neon); color: var(--bg); }
+.btn-gold { border-color: var(--neon-gold); color: var(--neon-gold); }
+.btn-gold:hover { background: var(--neon-gold); color: var(--bg); }
 </style>
 </head>
 <body>
@@ -37,7 +39,8 @@ th { color: var(--neon); }
         <button id="theme-toggle" class="theme-btn">🌙</button>
     </header>
     <main class="hero">
-        <img src="assets/ten-logo.png" alt="€TEN" onerror="this.style.display='none'" style="max-width: 180px; border-radius: 50%; border: 2px solid var(--neon); box-shadow: 0 0 40px var(--shadow); margin-bottom: 20px;">
+        <!-- ИСПРАВЛЕНО: путь к картинке без папки assets -->
+        <img src="ten-logo.png" alt="€TEN" onerror="this.style.display='none'" style="max-width: 180px; border-radius: 50%; border: 2px solid var(--neon); box-shadow: 0 0 40px var(--shadow); margin-bottom: 20px;">
         <h1>€TEN <span class="neon-text">(€10)</span></h1>
         <p class="subtitle">$0.0104 | Ethereum • ERC-20</p>
         <p style="max-width: 700px; margin: 20px auto; color: var(--muted);">TEN — the Ethereum gateway of Ecosystem 123. ERC-20. Connect Solana, BSC & ETH. Use for RWA funding, swaps & cross-chain settlements.</p>
@@ -46,7 +49,7 @@ th { color: var(--neon); }
         </div>
         <div style="margin: 30px 0;">
             <a href="https://app.uniswap.org/#/swap?outputCurrency=0x8Aa3B802A341B91fdfae3B51E1810a0f38B52030" target="_blank" class="btn-neon">Buy on Uniswap</a>
-            <a href="https://opensea.io/token/ethereum/0x8aa3b802a341b91fdfae3b51e1810a0f38b52030" target="_blank" class="btn-neon">OpenSea</a>
+            <a href="https://opensea.io/token/ethereum/0x8aa3b802a341b91fdfae3b51e1810a0f38b52030" target="_blank" class="btn-gold">OpenSea</a>
             <a href="https://etherscan.io/token/0x8Aa3B802A341B91fdfae3B51E1810a0f38B52030" target="_blank" class="btn-neon">Etherscan</a>
         </div>
     </main>

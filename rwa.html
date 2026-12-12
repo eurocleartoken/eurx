@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RWA — Ecosystem 123</title><link rel="stylesheet" href="style.css"></head>
+<body>
+    <header><div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div><nav><a href="index.html">Home</a><a href="swaps.html">Swaps</a><a href="rwa.html" class="active">RWA</a><a href="marketplace.html">Marketplace</a><a href="stocks.html">Stocks</a><a href="eco-exit.html">Eco Exit</a><a href="fintech.html">Fintech</a><a href="swift-sepa.html">SWIFT/SEPA</a><a href="ten.html">€TEN</a><a href="eurx.html">EURX</a></nav><button id="theme-toggle" class="theme-btn">🌙</button></header>
+    <main class="hero"><h1>🏭 <span class="neon-text">Real World Assets</span></h1><p class="subtitle">Tokenized energy, ecology, and infrastructure.</p>
+    <div class="card" style="max-width:600px; margin:40px auto; text-align:left;"><h2>Active Projects</h2><ul style="color:var(--muted); line-height:1.8; margin-left:20px;"><li>ekibastuz-gres-1 ($150M)</li><li>bishkek-tec ($50M)</li><li>nurek-hpp ($500M)</li></ul></div></main>
+    <footer><p>© 2026 Ecosystem 123.</p></footer>
+    <script>const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme'); if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; } toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });</script>
+</body>
+</html>

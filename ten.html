@@ -2,21 +2,6 @@
 <html lang="en">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>€TEN — Ecosystem 123</title><link rel="stylesheet" href="style.css">
 <style>
-:root { --bg: #050814; --neon: #00f0ff; --neon-gold: #ffd700; --text: #e0e6ff; --muted: #8a94c8; --border: #1e2350; --card-bg: rgba(15, 20, 45, 0.6); --header-bg: rgba(5, 8, 20, 0.85); --marquee-bg: rgba(0, 240, 255, 0.05); --shadow: rgba(0, 240, 255, 0.15); --gold-glow: rgba(255, 215, 0, 0.3); }
-body.light-theme { --bg: #f4f7ff; --neon: #0066cc; --neon-gold: #b8860b; --text: #121626; --muted: #4a5578; --border: #c0c8e0; --card-bg: rgba(255,255,255,0.8); --header-bg: rgba(244,247,255,0.9); --marquee-bg: rgba(0,102,204,0.05); --shadow: rgba(0,102,204,0.15); --gold-glow: rgba(184,134,11,0.2); }
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); transition: background 0.4s, color 0.4s; }
-header { display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--header-bg); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
-.logo { font-size: 24px; font-weight: 700; }
-.neon-text { color: var(--neon); text-shadow: 0 0 10px var(--neon); }
-nav a { color: var(--muted); text-decoration: none; margin-left: 15px; font-size: 13px; }
-nav a:hover, nav a.active { color: var(--neon-gold); text-shadow: 0 0 8px var(--neon-gold); }
-.theme-btn { background: transparent; border: 1px solid var(--border); border-radius: 50%; width: 40px; height: 40px; cursor: pointer; color: var(--text); }
-.marquee-top { width: 100%; overflow: hidden; white-space: nowrap; background: var(--marquee-bg); border-bottom: 1px solid var(--neon); padding: 8px 0; font-family: 'Courier New', monospace; font-size: 13px; color: var(--neon); }
-.marquee-content { display: inline-block; animation: scroll 25s linear infinite; }
-@keyframes scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
-.hero { text-align: center; padding: 60px 20px; }
-.hero h1 { font-size: 48px; margin-bottom: 8px; }
 .token-details { max-width: 900px; margin: 0 auto; padding: 0 20px; }
 .detail-block { background: var(--card-bg); border: 1px solid var(--border); border-radius: 20px; padding: 30px; margin-bottom: 24px; }
 .detail-block h2 { color: var(--neon-gold); margin-bottom: 20px; }
@@ -33,13 +18,11 @@ th { color: var(--neon); }
     <div class="marquee-top"><div class="marquee-content"><span>⚡ ECOSYSTEM 123</span><span>€TEN (€10)</span><span>ETHEREUM</span><span>ERC-20</span></div></div>
     <header>
         <div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div>
-        <nav>
-            <a href="index.html">Home</a><a href="swaps.html">Swaps</a><a href="rwa.html">RWA</a><a href="marketplace.html">Marketplace</a><a href="stocks.html">Stocks</a><a href="eco-exit.html">Eco Exit</a><a href="fintech.html">Fintech</a><a href="swift-sepa.html">SWIFT/SEPA</a><a href="ten.html" class="active">€TEN</a><a href="eurx.html">EURX</a>
-        </nav>
+        <nav><a href="index.html">Home</a><a href="swaps.html">Swaps</a><a href="rwa.html">RWA</a><a href="marketplace.html">Marketplace</a><a href="stocks.html">Stocks</a><a href="eco-exit.html">Eco Exit</a><a href="fintech.html">Fintech</a><a href="swift-sepa.html">SWIFT/SEPA</a><a href="ten.html" class="active">€TEN</a><a href="eurx.html">EURX</a></nav>
         <button id="theme-toggle" class="theme-btn">🌙</button>
     </header>
     <main class="hero">
-        <!-- ИСПРАВЛЕНО: путь к картинке без папки assets -->
+        <!-- ИСПРАВЛЕН ПУТЬ -->
         <img src="ten-logo.png" alt="€TEN" onerror="this.style.display='none'" style="max-width: 180px; border-radius: 50%; border: 2px solid var(--neon); box-shadow: 0 0 40px var(--shadow); margin-bottom: 20px;">
         <h1>€TEN <span class="neon-text">(€10)</span></h1>
         <p class="subtitle">$0.0104 | Ethereum • ERC-20</p>

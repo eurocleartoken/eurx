@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EURX — Ecosystem 123</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Marquee -->
+    <div class="marquee-top">
+        <div class="marquee-content">
+            <span>⚡ ECOSYSTEM 123</span> <span>EURX</span> <span>ETHEREUM</span> <span>ERC-20</span> <span>INSTITUTIONAL</span> <span>BANKING</span> <span>SWIFT</span> <span>SEPA</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="swaps.html">Swaps</a>
+            <a href="rwa.html">RWA</a>
+            <a href="marketplace.html">Marketplace</a>
+            <a href="stocks.html">Stocks</a>
+            <a href="eco-exit.html">Eco Exit</a>
+            <a href="fintech.html">Fintech</a>
+            <a href="swift-sepa.html">SWIFT/SEPA</a>
+            <a href="ten.html">€TEN</a>
+            <a href="eurx.html" class="active">EURX</a>
+        </nav>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+    </header>
+
+    <!-- Hero -->
+    <main>
+        <section class="hero" style="min-height:auto; padding: 60px 20px 20px;">
+            <img src="assets/eurx-logo.png" alt="EURX Logo" onerror="this.style.display='none'" style="max-width: 150px; border-radius: 50%; border: 2px solid var(--neon); box-shadow: 0 0 40px var(--shadow); margin-bottom: 20px;">
+            <h1>EURX <span class="neon-text">(Institutional)</span></h1>
+            <div class="ticker" style="font-size: 24px; color: var(--neon-gold); margin-bottom: 16px;">$1.00</div>
+            <div class="network" style="display: inline-block; padding: 6px 16px; background: rgba(0, 240, 255, 0.1); border: 1px solid var(--neon); border-radius: 20px; font-size: 14px; color: var(--neon); margin-bottom: 24px;">Ethereum • ERC-20</div>
+            <p class="subtitle" style="max-width: 700px; margin: 0 auto 40px; color: var(--muted); line-height: 1.8;">
+                EURX — the institutional banking token of Ecosystem 123 on Ethereum. Designed for high-value corporate settlements, cross-border SWIFT/SEPA payments, and RWA infrastructure. The corporate bridge between TradFi and DeFi.
+            </p>
+
+            <!-- Contract -->
+            <div class="contract-box" style="background: rgba(255, 215, 0, 0.05); border: 1px solid rgba(255, 215, 0, 0.15); border-radius: 12px; padding: 16px; margin: 20px auto; max-width: 800px; text-align: center; font-family: 'Courier New', monospace; font-size: 12px; color: var(--muted);">
+                📜 Contract: <span class="addr" style="color: var(--neon-gold);">TBA (To Be Announced)</span>
+                <button onclick="navigator.clipboard.writeText('TBA')" class="btn-neon" style="font-size:12px; padding:4px 12px; margin-left:8px;">📋 Copy</button>
+            </div>
+
+            <!-- Buttons -->
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 24px 0;">
+                <a href="https://app.uniswap.org/#/swap" target="_blank" class="btn-neon">🦄 Buy on Uniswap →</a>
+                <a href="https://opensea.io/" target="_blank" class="btn-neon btn-gold" style="border-color: var(--neon-gold); color: var(--neon-gold);">🌊 OpenSea →</a>
+                <a href="https://etherscan.io/" target="_blank" class="btn-neon btn-gold" style="border-color: var(--neon-gold); color: var(--neon-gold);">🔍 Etherscan →</a>
+            </div>
+        </section>
+
+        <!-- Tokenomics -->
+        <section style="max-width: 900px; margin: 0 auto; padding: 0 20px 40px;">
+            <div class="card" style="background: var(--card-bg); border: 1px solid var(--border); border-radius: 20px; padding: 30px; margin-bottom: 24px;">
+                <h2 style="color: var(--neon-gold); margin-bottom: 20px;">📊 Tokenomics</h2>
+                <table style="width: 100%; border-collapse: collapse;">
+                    <thead>
+                        <tr><th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--border); color: var(--neon);">Category</th><th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--border); color: var(--neon);">Share</th><th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--border); color: var(--neon);">Amount</th><th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--border); color: var(--neon);">Purpose</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);">PinkSale Presale</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">35%</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">35,000,000</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">Fundraising</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);">Liquidity (Uniswap)</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">30%</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">30,000,000</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">24-month lock</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);">Institutional Vault</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">20%</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">20,000,000</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">Bank partnerships</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);">Marketing & CEX</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">10%</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">10,000,000</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">Listings, B2B events</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);">Team & Dev</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">5%</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">5,000,000</td><td style="padding: 10px; border-bottom: 1px solid var(--border);">Vesting: 12+24 mo</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Details -->
+            <div class="card" style="background: var(--card-bg); border: 1px solid var(--border); border-radius: 20px; padding: 30px; margin-bottom: 24px;">
+                <h2 style="color: var(--neon-gold); margin-bottom: 20px;">📋 Token Details</h2>
+                <table style="width: 100%; border-collapse: collapse;">
+                    <tbody>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);"><strong>Name</strong></td><td style="padding: 10px; border-bottom: 1px solid var(--border);">EURX</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);"><strong>Ticker</strong></td><td style="padding: 10px; border-bottom: 1px solid var(--border);">EURX</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);"><strong>Network</strong></td><td style="padding: 10px; border-bottom: 1px solid var(--border);">Ethereum (ERC-20)</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);"><strong>Total Supply</strong></td><td style="padding: 10px; border-bottom: 1px solid var(--border);">100,000,000</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);"><strong>Presale Price</strong></td><td style="padding: 10px; border-bottom: 1px solid var(--border);">$1.00</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid var(--border);"><strong>Listing Price</strong></td><td style="padding: 10px; border-bottom: 1px solid var(--border);">$0.80 (80%)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <a href="index.html" style="display: inline-block; margin: 20px 0; color: var(--neon-gold); text-decoration: none; font-weight: 500;">← Back to Home</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Ecosystem 123. All links lead to real platforms.</p>
+    </footer>
+
+    <script>
+        const toggleBtn = document.getElementById('theme-toggle');
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'light') {
+            document.body.classList.add('light-theme');
+            toggleBtn.textContent = '☀️';
+        }
+        toggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('light-theme');
+            const isLight = document.body.classList.contains('light-theme');
+            toggleBtn.textContent = isLight ? '☀️' : '🌙';
+            localStorage.setItem('theme', isLight ? 'light' : 'dark');
+        });
+    </script>
+</body>
+</html>

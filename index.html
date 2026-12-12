@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ecosystem 123</title><link rel="stylesheet" href="style.css"></head>
+<body>
+    <div class="marquee-top"><div class="marquee-content"><span>⚡ ECOSYSTEM 123</span><span>€TEN</span><span>EURX</span><span>€FORTY</span><span>€SIXTY</span><span>€11</span><span>€12</span><span>$EXITS</span><span>€ECO</span></div></div>
+    <header>
+        <div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div>
+        <nav>
+            <a href="index.html" class="active">Home</a><a href="swaps.html">Swaps</a><a href="rwa.html">RWA</a>
+            <a href="marketplace.html">Marketplace</a><a href="stocks.html">Stocks</a><a href="eco-exit.html">Eco Exit</a>
+            <a href="fintech.html">Fintech</a><a href="swift-sepa.html">SWIFT/SEPA</a><a href="ten.html">€TEN</a><a href="eurx.html">EURX</a>
+        </nav>
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+    </header>
+    <main class="hero">
+        <h1>ECOSYSTEM <span class="neon-text">123</span></h1>
+        <p class="subtitle">Six tokens. One ecosystem. Infinite possibilities.</p>
+        <div id="live-counters" class="counter-container"></div>
+    </main>
+    <section class="grid-section">
+        <div class="card"><h2>🔄 Swaps</h2><p>Instant exchange between tokens.</p><a href="swaps.html" class="btn-neon">Explore →</a></div>
+        <div class="card"><h2>🏭 RWA</h2><p>Real-world assets.</p><a href="rwa.html" class="btn-neon">Explore →</a></div>
+        <div class="card"><h2>🛒 Marketplace 500+</h2><p>500+ products and services.</p><a href="marketplace.html" class="btn-neon">Explore →</a></div>
+        <div class="card"><h2>📈 Stocks</h2><p>Traditional stock trading.</p><a href="stocks.html" class="btn-neon">Explore →</a></div>
+        <div class="card"><h2>🌱 Eco Exit</h2><p>Solving environmental problems.</p><a href="eco-exit.html" class="btn-neon">Explore →</a></div>
+        <div class="card"><h2>🏦 1000+ Fintech</h2><p>Global financial integrations.</p><a href="fintech.html" class="btn-neon">Explore →</a></div>
+        <div class="card"><h2>🏦 SWIFT / SEPA</h2><p>Banking transaction examples.</p><a href="swift-sepa.html" class="btn-neon">Explore →</a></div>
+        <div class="card"><h2>🪙 €TEN (€10)</h2><p>Ethereum gateway token.</p><a href="ten.html" class="btn-neon">Explore →</a></div>
+        <div class="card"><h2>🏛️ EURX</h2><p>Institutional banking token.</p><a href="eurx.html" class="btn-neon">Explore →</a></div>
+    </section>
+    <footer><p>© 2026 Ecosystem 123. All links lead to real platforms.</p></footer>
+    <script src="counter.js"></script>
+    <script>
+        const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; }
+        toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });
+    </script>
+</body>
+</html>

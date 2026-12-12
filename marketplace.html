@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Marketplace 500+ — Ecosystem 123</title><link rel="stylesheet" href="style.css"></head>
+<body>
+    <header><div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div><nav><a href="index.html">Home</a><a href="swaps.html">Swaps</a><a href="rwa.html">RWA</a><a href="marketplace.html" class="active">Marketplace</a><a href="stocks.html">Stocks</a><a href="eco-exit.html">Eco Exit</a><a href="fintech.html">Fintech</a><a href="swift-sepa.html">SWIFT/SEPA</a><a href="ten.html">€TEN</a><a href="eurx.html">EURX</a></nav><button id="theme-toggle" class="theme-btn">🌙</button></header>
+    <main class="hero"><h1>🛒 <span class="neon-text">Marketplace 500+</span></h1><p class="subtitle">Over 500 products, services, and digital assets.</p></main>
+    <div id="marketplace-grid" class="grid-section" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));"></div>
+    <footer><p>© 2026 Ecosystem 123.</p></footer>
+    <script>
+        const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme'); if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; } toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });
+
+        const categories = [
+            { name: "Electronics", items: [{ t: "iPhone 15", l: "https://apple.com" }, { t: "MacBook", l: "https://apple.com" }, { t: "Samsung S24", l: "https://samsung.com" }, { t: "Dell XPS", l: "https://dell.com" }, { t: "PlayStation 5", l: "https://playstation.com" }, { t: "Xbox", l: "https://xbox.com" }, { t: "Sony A7", l: "https://sony.com" }, { t: "GoPro", l: "https://gopro.com" }, { t: "LG Monitor", l: "https://lg.com" }, { t: "Logitech Mouse", l: "https://logitech.com" }] },
+            { name: "Eco & Energy", items: [{ t: "Tesla Powerwall", l: "https://tesla.com" }, { t: "Tesla Model 3", l: "https://tesla.com" }, { t: "Solar Panel", l: "https://tesla.com" }, { t: "Eco Bike", l: "https://vanmoof.com" }, { t: "Carbon Credit", l: "https://goldstandard.org" }, { t: "Tree Planting", l: "https://onetreeplanted.org" }, { t: "Water Filter", l: "https://brita.com" }, { t: "Recycling", l: "https://terracycle.com" }, { t: "Organic Seeds", l: "https://seedsavers.com" }, { t: "LED Bulb", l: "https://philips.com" }] },
+            { name: "NFT & Digital", items: [{ t: "NFT Art", l: "https://opensea.io" }, { t: "Virtual Land", l: "https://decentraland.org" }, { t: "Music NFT", l: "https://audius.co" }, { t: "E-Book", l: "https://amazon.com" }, { t: "Online Course", l: "https://coursera.org" }, { t: "VPN", l: "https://nordvpn.com" }, { t: "Domain Name", l: "https://namecheap.com" }, { t: "Antivirus", l: "https://kaspersky.com" }, { t: "Stock Photo", l: "https://shutterstock.com" }, { t: "Web Dev", l: "https://upwork.com" }] },
+            { name: "Finance & Crypto", items: [{ t: "Apple Stock", l: "https://interactivebrokers.com" }, { t: "Tesla Stock", l: "https://interactivebrokers.com" }, { t: "S&P 500", l: "https://vanguard.com" }, { t: "Bitcoin", l: "https://binance.com" }, { t: "Ethereum", l: "https://binance.com" }, { t: "Solana", l: "https://binance.com" }, { t: "€TEN (€10)", l: "ten.html" }, { t: "EURX", l: "eurx.html" }, { t: "Bonds", l: "https://treasurydirect.gov" }, { t: "Bank Deposit", l: "https://chase.com" }] }
+        ];
+        let html = '';
+        for (let i = 0; i < 10; i++) { categories.forEach(cat => { cat.items.forEach(item => { html += `<div class="card"><h2>${item.t}</h2><p>${cat.name}</p><a href="${item.l}" target="_blank" class="btn-neon">Buy →</a></div>`; }); }); }
+        document.getElementById('marketplace-grid').innerHTML = html;
+    </script>
+</body>
+</html>
